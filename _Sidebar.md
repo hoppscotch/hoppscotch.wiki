@@ -13,6 +13,8 @@
 - [Postwoman.io](https://postwoman.io)
 - [GitHub](https://github.com/liyasthomas/postwoman)
 - [Docker](https://hub.docker.com/r/liyasthomas/postwoman)
+- [Issues](https://github.com/liyasthomas/postwoman/issues)
+- [Pull requests](https://github.com/liyasthomas/postwoman/pulls)
 
 **Features**
 - [PWA](https://github.com/liyasthomas/postwoman/wiki/PWA)
