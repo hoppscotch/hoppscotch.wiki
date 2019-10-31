@@ -10,12 +10,18 @@
 ---
 
 **Quick links**
-- [postwoman.io](https://postwoman.io)
+- [Postwoman.io](https://postwoman.io)
 - [GitHub](https://github.com/liyasthomas/postwoman)
 - [Docker](https://hub.docker.com/r/liyasthomas/postwoman)
 
 **Features**
 - PWA
+- Customizations
+- Websocket
+- History
+- Collections
+- Proxy
+- Pre-Request Scripts
 
 **Others**
 - [Story behind Postwoman](https://dev.to/liyasthomas/i-created-postwoman-an-online-open-source-api-request-builder-41md)
