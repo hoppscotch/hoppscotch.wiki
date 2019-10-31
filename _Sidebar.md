@@ -11,8 +11,8 @@
 
 **Quick links**
 - [postwoman.io](https://postwoman.io)
-- [Repository]()
-- [Docker]()
+- [GitHub](https://github.com/liyasthomas/postwoman)
+- [Docker](https://hub.docker.com/r/liyasthomas/postwoman)
 
 **Features**
 - PWA
