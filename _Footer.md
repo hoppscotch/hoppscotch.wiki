@@ -1,2 +1,2 @@
 ## Questions or need help? 💁
-Check out our [Telegram Group](https://t.me/postwoman_app) or [Discord Server](https://discord.gg/GAMWxmR) getting in touch with us. Or contact author on Twitter [@liyasthomas](https://twitter.com/liyasthomas).
+Check out our [Telegram Group](https://t.me/postwoman_app) or [Discord Server](https://discord.gg/GAMWxmR) for getting in touch with us. Or contact author on Twitter [@liyasthomas](https://twitter.com/liyasthomas).
