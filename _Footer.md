@@ -8,4 +8,4 @@ Check out our [Telegram Group](https://t.me/postwoman_app) or [Discord Server](h
 
 ---
 
-[Wiki Home](https://github.com/liyasthomas/postwoman/wiki) • [Postwoman.io](https://postwoman.io/) • [GitHub Repository](https://github.com/liyasthomas/postwoman) • [Twitter](https://twitter.com/postwoman_io)
+[Wiki Home](https://github.com/liyasthomas/postwoman/wiki) • [Postwoman.io](https://postwoman.io/) • [GitHub](https://github.com/liyasthomas/postwoman) • [Twitter](https://twitter.com/postwoman_io)
