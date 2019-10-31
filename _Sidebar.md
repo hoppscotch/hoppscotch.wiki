@@ -15,13 +15,13 @@
 - [Docker](https://hub.docker.com/r/liyasthomas/postwoman)
 
 **Features**
-- [PWA](/PWA)
-- Customizations
-- Websocket
-- History
-- Collections
-- Proxy
-- Pre-Request Scripts
+- [PWA](https://github.com/liyasthomas/postwoman/wiki/PWA)
+- [Customize](https://github.com/liyasthomas/postwoman/wiki/Customize)
+- [WebSocket](https://github.com/liyasthomas/postwoman/wiki/WebSocket)
+- [History](https://github.com/liyasthomas/postwoman/wiki/History)
+- [Collections](https://github.com/liyasthomas/postwoman/wiki/Collections)
+- [Proxy](https://github.com/liyasthomas/postwoman/wiki/Proxy)
+- [Pre-Request Scripts](https://github.com/liyasthomas/postwoman/wiki/Pre-Request-Scripts)
 
 **Others**
 - [Story behind Postwoman](https://dev.to/liyasthomas/i-created-postwoman-an-online-open-source-api-request-builder-41md)
