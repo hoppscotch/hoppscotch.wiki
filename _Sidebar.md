@@ -15,7 +15,7 @@
 - [Docker](https://hub.docker.com/r/liyasthomas/postwoman)
 
 **Features**
-- PWA
+- [PWA](/PWA)
 - Customizations
 - Websocket
 - History
