@@ -2,6 +2,8 @@
 
 **Request entries are synced with local session storage to reuse with a single click**
 
+### Fields:
+
 * Label
 * Timestamp
 * Method
