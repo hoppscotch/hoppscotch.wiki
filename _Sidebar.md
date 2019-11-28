@@ -24,7 +24,9 @@
 - [Collections](https://github.com/liyasthomas/postwoman/wiki/Collections)
 - [Proxy](https://github.com/liyasthomas/postwoman/wiki/Proxy)
 - [Pre-Request Scripts](https://github.com/liyasthomas/postwoman/wiki/Pre-Request-Scripts)
+- [i18n](https://github.com/liyasthomas/postwoman/wiki/i18n)
 
 **Others**
 - [Story behind Postwoman](https://dev.to/liyasthomas/i-created-postwoman-an-online-open-source-api-request-builder-41md)
-- [Twitter](https://twitter.com/postwoman_io)
+- [Postwoman v1.0](https://dev.to/liyasthomas/postwoman-v1-0-a-free-fast-beautiful-alternative-to-postman-mn0)
+- [Twitter](https://twitter.com/liyasthomas)
