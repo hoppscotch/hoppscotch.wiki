@@ -20,6 +20,22 @@ pw.test('Arithmetic on number types', () => {
 });
 ```
 
+## Accessing response data.
+
+It's desirable to write tests against a response. This is done by accessing the `pw.response` object.
+
+```
+pw.test('Response is ok', () => {
+    pw.expect(pw.response.status).toBe(200);
+    pw.expect(pw.response.body).not.toHaveProperty('errors');
+})
+
+### Currently supported response values
+
+* `status`: -number- The status code as an integer.
+* `headers`: -object- The response headers.
+* `body`: -object- the data in the response. In many requests, this is the JSON sent by the server.
+
 ## `pw` API
 
 Coming Soon.
