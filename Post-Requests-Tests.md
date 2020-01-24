@@ -24,11 +24,12 @@ pw.test('Arithmetic on number types', () => {
 
 It's desirable to write tests against a response. This is done by accessing the `pw.response` object.
 
-```
+```javascript
 pw.test('Response is ok', () => {
     pw.expect(pw.response.status).toBe(200);
     pw.expect(pw.response.body).not.toHaveProperty('errors');
 })
+```
 
 ### Currently supported response values
 
