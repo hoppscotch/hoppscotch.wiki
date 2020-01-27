@@ -24,6 +24,7 @@
 - [Collections](https://github.com/liyasthomas/postwoman/wiki/Collections)
 - [Proxy](https://github.com/liyasthomas/postwoman/wiki/Proxy)
 - [Pre-Request Scripts](https://github.com/liyasthomas/postwoman/wiki/Pre-Request-Scripts)
+- [Post Requests Tests](https://github.com/liyasthomas/postwoman/wiki/Post-Requests-Tests)
 - [i18n](https://github.com/liyasthomas/postwoman/wiki/i18n)
 
 **Others**
