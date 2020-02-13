@@ -4,41 +4,25 @@ A section named `Tests` is available to assert expected values of a response. Th
 
 ## Getting Started
 
-A special `pw` object contains various methods for creating tests and is made available globally. It can be referenced by name to access methods such as `pw.test` and `pw.expect`.
+A special `pw` object contains various methods for creating tests and is made available globally. It can be referenced by name to access methods such as `pw.env.set()`.
 
 ```javascript
-pw.expect(1).toBe(1);
-pw.expect({foo: 'bar'}).not.toHaveProperty('unexpected');
+pw.env.set("foo", "bar");
 ```
 
-`pw.expect` can be used directly for quick and convenient testing. Or, if preferred, `pw.test` can be used to better organize test code.
+`pw.env.set()` can be used directly for quick and convenient environment variables definition. Or, if preferred, `pw.env.set()` can be used to better organize requet code.
 
 ```javascript
-pw.test('Arithmetic on number types', () => {
-   pw.expect(1+1).toBe(2);
-   pw.expect(2+2).toBe(2*2);
-});
+pw.env.set("baseURL", "https://httpbin.org");
 ```
 
-## Accessing response data.
+## Accessing environment data.
 
-It's desirable to write tests against a response. This is done by accessing the `pw.response` object.
+It's desirable to write environment variables against a request. This is done by accessing the `<<variable_name>>` object.
 
 ```javascript
-pw.test('Response is ok', () => {
-    pw.expect(pw.response.status).toBe(200);
-    pw.expect(pw.response.body).not.toHaveProperty('errors');
+<<baseURL>>>
 })
 ```
 
-### Currently supported response values
-
-* `status`: -number- The status code as an integer.
-* `headers`: -object- The response headers.
-* `body`: -object- the data in the response. In many requests, this is the JSON sent by the server.
-
-## `pw` API
-
-Coming Soon.
-
-
+Use environment variables enclosed in double angular brackets (<<>>) anywhere in request section.
