@@ -1,4 +1,4 @@
-**Author of this project (myself) is very bad at writing Wiki and Docs. Help him!**
+**Author of this project (myself) is very bad at writing Wiki and Docs. Help me!**
 
 **Quick links**
 - [Postwoman.io](https://postwoman.io)
