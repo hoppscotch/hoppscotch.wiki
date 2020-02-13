@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://postwoman.io"><img src="https://raw.githubusercontent.com/liyasthomas/postwoman/master/static/icons/logo.svg" alt="Liyas Thomas" height="128"></a>
   <br>
-  <h1><a href="https://postwoman.io">Postwoman.io</a></h1>
+  <h1><a href="https://postwoman.io">Postwoman</a></h1>
   <p>
     <b>
       A free, fast & beautiful API request builder - <a href="https://postwoman.launchaco.com">Subscribe</a>
