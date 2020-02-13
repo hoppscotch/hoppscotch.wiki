@@ -3,7 +3,9 @@
   <br>
   <h1><a href="https://postwoman.io">Postwoman.io</a></h1>
   <p>
-    API request builder - Helps you create your requests faster, saving you precious time on your development - <a href="https://postwoman.launchaco.com">Subscribe</a>
+    <b>
+      A free, fast & beautiful API request builder - <a href="https://postwoman.launchaco.com">Subscribe</a>
+    </b>
   </p>
 </div>
 
