@@ -39,6 +39,83 @@ pw.test('Response is ok', () => {
 
 ## `pw` API
 
-Coming Soon.
+### `.expect`
+
+* `.expect(value)`
+* `.not`
+* `.toBe(expectation)`
+* `.toBeLevel2xx`
+* `.toBeLevel3xx`
+* `.toBeLevel4xx`
+* `.toBeLevel5xx`
+
+#### `.expect(value)`
+
+The method always used to start testing a value. Value passed will be used to test an expectation, in most cases equality or inequality.
+
+```javascript
+pw.expect(value).toBe(anotherValue);
+```
+
+For testing other properties, such as a range, use standard JavaScript operators to convert to a boolean.
+
+```javascript
+pw.expect(numberValue > 100 && numberValue <=150).toBe(true);
+```
+
+#### `.not`
+
+Test inequality. Use directly after `.expect` to make to make following methods pass when they would fail, and fail when they would pass.
+
+```
+pw.expect(true).not.toBe(false);
+pw.expect(200).not.toBeLevel3xx();
+```
+
+### `.toBe(expectation)`
+
+Test equality. Fails if the preceding expect value does not equal the expectation value.
+
+```
+pw.expect('hello').toBe('hello');
+```
+
+`.toBe` uses strict equality and is recommended for primitive data types.
+
+```javascript
+// All of the following statements would fail.
+pw.expect(5).toBe('5');
+pw.expect('postwoman').toBe('PostWoman');
+pw.expect([]).toBe([]);
+```
+
+#### `.toBeLevelxxx()`
+
+Four different methods exist, one for each http status code level (2-5). Tests that a given status code is of the appropriate level. An appropriate level is defined being within range such that the digit in the 100s place is the given number. In other words, given the number 2 (as `.toBeLevel2xx`), the value must be within `200` and `299` inclusive.
+
+This _will_ parse non number values using the `parseInt` global, so numbers as strings (eg `"200"`) are acceptable.
+
+```javascript
+// Both examples would pass.
+expect(200).toBeLevel2xx();
+expect('404').toBeLevel4xx();
+```
+
+### `.test(name, fn)`
+
+Create a group of tests, with the `name` as a string and `fn` as a callback function to write tests associated with the group. The test results will include the given `name` for better organization.
+
+You cannot nest `.test` within a `.test` callback function.
+
+```javascript
+pw.test('a group of tests', () => {
+   pw.expect(10).toBe(10);
+   // more tests here
+});
+```
+
+### `.response`
+
+Coming soon.
 
 
