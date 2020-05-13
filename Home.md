@@ -17,6 +17,7 @@
 - [Pre-Request Scripts](https://github.com/liyasthomas/postwoman/wiki/Pre-Request-Scripts)
 - [Post Requests Tests](https://github.com/liyasthomas/postwoman/wiki/Post-Requests-Tests)
 - [i18n](https://github.com/liyasthomas/postwoman/wiki/i18n)
+- [Hosting](https://github.com/liyasthomas/postwoman/wiki/Hosting)
 
 **Others**
 - [Story behind Postwoman](https://dev.to/liyasthomas/i-created-postwoman-an-online-open-source-api-request-builder-41md)
