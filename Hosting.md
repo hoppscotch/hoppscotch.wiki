@@ -40,3 +40,13 @@ The SPA idea is simple! When SPA mode is enabled and we run build, generation au
 2. Deploy the created `dist/` folder to your static hosting like Surge, GitHub Pages or nginx.
 
 [Read more on Nuxt commands](https://nuxtjs.org/guide/commands)
+
+---
+
+# How to deploy
+- [GitHub Pages](https://nuxtjs.org/faq/github-pages)
+- [Netlify](https://nuxtjs.org/faq/netlify-deployment)
+- [Now](https://nuxtjs.org/faq/now-deployment)
+- [Surge](https://nuxtjs.org/faq/surge-deployment)
+
+[Read more on Nuxt Deployment](https://nuxtjs.org/faq)
