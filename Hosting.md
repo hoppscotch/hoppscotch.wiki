@@ -50,3 +50,14 @@ The SPA idea is simple! When SPA mode is enabled and we run build, generation au
 - [Surge](https://nuxtjs.org/faq/surge-deployment)
 
 [Read more on Nuxt Deployment](https://nuxtjs.org/faq)
+
+## Firebase Dependency
+Essential features are coupled with the Auth + Sync features provided by Firebase.
+
+- Update `.env.example` file found in repository's root directory with your own keys and rename it to `.env`.
+
+_Sample keys only works with the production build._
+
+To disable Firebase functionalities, comment out all instances Firebase invocation in application code. I'm working on finding a way to turn off Firebase facilities implicitly.
+
+`.env` is kept and is optional. If you or your team wants to host a seperate custom version, update env with your own keys.
