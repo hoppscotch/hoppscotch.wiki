@@ -3,9 +3,9 @@ Check out our [Telegram Group](https://t.me/postwoman_app) or [Discord Server](h
 
 ## Support us 🙌
 - [GitHub Sponsors](https://github.com/sponsors/postwoman-io)
-- [PayPal](https://www.paypal.me/liyascthomas)
 - [Open Collective](https://opencollective.com/postwoman)
 - [Patreon](https://www.patreon.com/liyasthomas)
+- [PayPal](https://www.paypal.me/liyascthomas)
 
 ---
 
