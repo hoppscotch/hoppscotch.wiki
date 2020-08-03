@@ -8,4 +8,8 @@
 * Choose accent color: Green (default), Yellow, Pink, Red, Purple, Orange, Cyan and Blue
 * Toggle multi-colored frames
 
+**Settings > Theme**
+
+![Themes](https://i.imgur.com/oaTo9Gx.png)
+
 _Customized themes are synced with local session storage_
