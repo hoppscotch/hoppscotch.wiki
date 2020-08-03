@@ -35,3 +35,7 @@ It's desirable to write environment variables against a request. This is done by
 ```
 
 Use environment variables enclosed in double angular brackets (<<>>) anywhere in request section.
+
+**Example: Environment variables with pre-request scripts**
+
+![Environment variables](https://i.imgur.com/LTAYYXl.png)
