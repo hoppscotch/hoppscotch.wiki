@@ -6,6 +6,19 @@
 * Fast - Respond quickly to user interactions with silky smooth animations and no janky scrolling.
 * Engaging - Feel like a natural app on the device, with an immersive user experience.
 
+## How to install Postwoman PWA on your mobile?
+1. Open [Postwoman](https://postwoman.io) in your browser.
+1. Click on the "Install as PWA" ("Offline Bolt" icon) in header or open your browser’s options (three dot menu) > scroll down and tap "Add to Home screen".
+1. Confirm by tapping Add.
+
+
+![Install as PWA](https://i.imgur.com/69QqA8W.png)
+
+## To install Postwoman PWA in your desktop:
+1. Open [Postwoman](https://postwoman.io) in your browser.
+1. Click on "Install button" ("+" inside circle icon) in the address bar.
+1. Click Install.
+
 ### Reliable
 
 When launched from the user’s home screen, service workers enable a Progressive Web App to load instantly, regardless of the network state.
