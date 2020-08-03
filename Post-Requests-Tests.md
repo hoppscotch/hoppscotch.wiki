@@ -118,4 +118,6 @@ pw.test('a group of tests', () => {
 
 Coming soon.
 
+**Example: tests using post-request scripts**
 
+![Tests](https://i.imgur.com/pxdTcDH.png)
