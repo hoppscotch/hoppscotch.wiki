@@ -1,5 +1,6 @@
 # Keyboard shortcuts
-## Optimized for efficiency.
+
+**Optimized for efficiency.**
 
 <p>
 
