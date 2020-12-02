@@ -40,15 +40,15 @@ pw.test('Response is ok', () => {
 ## `pw` API
 
 * [`.expect(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#expectvalue)
-* `.not`
-* `.toBe(expectation)`
-* `.toBeLevel2xx()`
-* `.toBeLevel3xx()`
-* `.toBeLevel4xx()`
-* `.toBeLevel5xx()`
-* `.toBeType(type)`
-* `.toHaveLength(number)`
-* `.test(name, fn)`
+* [`.not`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#not)
+* [`.toBe(expectation)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobeexpectation)
+* [`.toBeLevel2xx()`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobelevelxxx)
+* [`.toBeLevel3xx()`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobelevelxxx)
+* [`.toBeLevel4xx()`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobelevelxxx)
+* [`.toBeLevel5xx()`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobelevelxxx)
+* [`.toBeType(type)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobetypetype)
+* [`.toHaveLength(number)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#toHaveLength)
+* [`.test(name, fn)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#testname-fn)
 
 #### `.expect(value)`
 
