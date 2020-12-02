@@ -104,6 +104,8 @@ pw.expect('404').toBeLevel4xx();
 
 #### `.toBeType(type)`
 
+Use `.toBeType(type)` to check data type of a variable. `type` can be one among `"string", "boolean", "number", "object", "undefined", "bigint", "symbol" or "function"`
+
 ```javascript
 pw.expect(5).toBeType("number");
 pw.expect("hello").toBeType("string");
