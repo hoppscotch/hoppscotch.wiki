@@ -39,15 +39,16 @@ pw.test('Response is ok', () => {
 
 ## `pw` API
 
-### `.expect`
-
-* `.expect(value)`
+* [`.expect(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#expectvalue)
 * `.not`
 * `.toBe(expectation)`
-* `.toBeLevel2xx`
-* `.toBeLevel3xx`
-* `.toBeLevel4xx`
-* `.toBeLevel5xx`
+* `.toBeLevel2xx()`
+* `.toBeLevel3xx()`
+* `.toBeLevel4xx()`
+* `.toBeLevel5xx()`
+* `.toBeType(type)`
+* `.toHaveLength(number)`
+* `.test(name, fn)`
 
 #### `.expect(value)`
 
@@ -72,7 +73,7 @@ pw.expect(true).not.toBe(false);
 pw.expect(200).not.toBeLevel3xx();
 ```
 
-### `.toBe(expectation)`
+#### `.toBe(expectation)`
 
 Test equality. Fails if the preceding expect value does not equal the expectation value.
 
@@ -85,7 +86,7 @@ pw.expect('hello').toBe('hello');
 ```javascript
 // All of the following statements would fail.
 pw.expect(5).toBe('5');
-pw.expect('postwoman').toBe('PostWoman');
+pw.expect('hello').toBe('Hello');
 pw.expect([]).toBe([]);
 ```
 
@@ -93,15 +94,30 @@ pw.expect([]).toBe([]);
 
 Four different methods exist, one for each http status code level (2-5). Tests that a given status code is of the appropriate level. An appropriate level is defined being within range such that the digit in the 100s place is the given number. In other words, given the number 2 (as `.toBeLevel2xx`), the value must be within `200` and `299` inclusive.
 
-This _will_ parse non number values using the `parseInt` global, so numbers as strings (eg `"200"`) are acceptable.
+This _will_ parse non numeric values using the `parseInt` global, so numbers as strings (eg `"200"`) are acceptable.
 
 ```javascript
 // Both examples would pass.
-expect(200).toBeLevel2xx();
-expect('404').toBeLevel4xx();
+pw.expect(200).toBeLevel2xx();
+pw.expect('404').toBeLevel4xx();
 ```
 
-### `.test(name, fn)`
+#### `.toBeType(type)`
+
+```javascript
+pw.expect(5).toBeType("number");
+pw.expect("hello").toBeType("string");
+```
+
+#### `.toHaveLength(number)`
+
+Use `.toHaveLength(number)` to check that an object has a `.length` property and it is set to a certain numeric value.
+
+```javascript
+pw.expect('variable').toHaveLength(8);
+```
+
+#### `.test(name, fn)`
 
 Create a group of tests, with the `name` as a string and `fn` as a callback function to write tests associated with the group. The test results will include the given `name` for better organization.
 
@@ -114,7 +130,7 @@ pw.test('a group of tests', () => {
 });
 ```
 
-### `.response`
+#### `.response`
 
 Coming soon.
 
