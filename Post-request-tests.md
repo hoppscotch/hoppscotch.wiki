@@ -183,7 +183,7 @@ pw.test("a group of tests", () => {
 
 ## Examples
 
-### Test whether the response status code is 200
+Test whether the response status code is 200.
 
 ```javascript
 pw.test("Response status is 200", () => {
@@ -191,7 +191,7 @@ pw.test("Response status is 200", () => {
 });
 ```
 
-### Parse the data as JSON and assert properties from the response body
+Parse the data as JSON and assert properties from the response body.
 
 ```javascript
 pw.test("Project name is Hoppscotch", () => {
