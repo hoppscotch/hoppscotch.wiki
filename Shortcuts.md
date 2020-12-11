@@ -9,7 +9,7 @@
 | <kbd>Ctrl</kbd> + <kbd>G</kbd> | Send/Cancel Request    |
 | <kbd>Ctrl</kbd> + <kbd>S</kbd> | Save to Collections    |
 | <kbd>Ctrl</kbd> + <kbd>K</kbd> | Copy Request Link      |
-| <kbd>Ctrl</kbd> + <kbd>L</kbd> | Reset Request          |
+| <kbd>Ctrl</kbd> + <kbd>I</kbd> | Reset Request          |
 | <kbd>Alt</kbd> + <kbd>🠋</kbd>  | Select Next method     |
 | <kbd>Alt</kbd> + <kbd>🠉</kbd>  | Select Previous method |
 | <kbd>Alt</kbd> + <kbd>G</kbd>  | Select `GET` method      |
