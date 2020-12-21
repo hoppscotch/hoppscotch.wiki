@@ -40,16 +40,16 @@ If neither a `pw.expect` nor `pw.test` statement is present, no test reports wil
 
 ## `pw` API
 
-- [`.expect(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#expectvalue)
-- [`.not`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#not)
-- [`.toBe(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobeexpectation)
-- [`.toBeLevel2xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobelevelxxx)
-- [`.toBeLevel3xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobelevelxxx)
-- [`.toBeLevel4xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobelevelxxx)
-- [`.toBeLevel5xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobelevelxxx)
-- [`.toBeType(type)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#tobetypetype)
-- [`.toHaveLength(number)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#toHaveLength)
-- [`.test(name, fn)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Requests-Tests#testname-fn)
+- [`.expect(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#expectvalue)
+- [`.not`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#not)
+- [`.toBe(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobeexpectation)
+- [`.toBeLevel2xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobelevelxxx)
+- [`.toBeLevel3xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobelevelxxx)
+- [`.toBeLevel4xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobelevelxxx)
+- [`.toBeLevel5xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobelevelxxx)
+- [`.toBeType(type)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobetypetype)
+- [`.toHaveLength(number)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#toHaveLength)
+- [`.test(name, fn)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#testname-fn)
 
 ### `.expect(value)`
 
