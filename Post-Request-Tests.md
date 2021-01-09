@@ -21,7 +21,7 @@ pw.expect(2).not.toBe(2);
 Wrap `expect` statements with `pw.test` to group and describe related statements.
 
 ```javascript
-// This will return 4 lines on the test report, grouped under "String operations".
+// This will return 4 lines on the test report, grouped under "Arithmetic operations"
 pw.test("Arithmetic operations", () => {
   const size = 500 + 500;
   pw.expect(size).toBe(1000);
