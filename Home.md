@@ -1,5 +1,3 @@
-**Author of this project (myself [@liyasthomas](https://github.com/liyasthomas)) is very bad at writing Wiki and Docs. Help me!**
-
 **Quick links**
 - [Hoppscotch.io](https://hoppscotch.io)
 - [GitHub](https://github.com/hoppscotch/hoppscotch)
