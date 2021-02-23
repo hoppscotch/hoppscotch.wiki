@@ -1,15 +1,5 @@
 # Production Deployment
 
-PW is built with Nuxt.js which lets you choose between three modes to deploy your application: SSR, Static Generated, or SPA.
-
-## Server-Side Rendered Deployment (Universal SSR)
-To deploy, instead of running nuxt, you probably want to build ahead of time. Therefore, building and starting are separate commands:
-
-```
-nuxt build
-nuxt start
-```
-
 ## Static Generated Deployment (Pre-rendered)
 
 Nuxt.js gives you the ability to host your web application on any static hosting.
