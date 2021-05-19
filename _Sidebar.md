@@ -30,6 +30,7 @@
 - [i18n](https://github.com/hoppscotch/hoppscotch/wiki/i18n)
 - [Hosting](https://github.com/hoppscotch/hoppscotch/wiki/Hosting)
 - [Shortcuts](https://github.com/hoppscotch/hoppscotch/wiki/Shortcuts)
+- [Teams](https://github.com/hoppscotch/hoppscotch/wiki/Teams)
 
 **Others**
 - [Story behind Hoppscotch (Postwoman)](https://dev.to/liyasthomas/i-created-postwoman-an-online-open-source-api-request-builder-41md)
