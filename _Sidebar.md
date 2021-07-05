@@ -25,6 +25,7 @@
 - [History](https://github.com/hoppscotch/hoppscotch/wiki/History)
 - [Collections](https://github.com/hoppscotch/hoppscotch/wiki/Collections)
 - [Proxy](https://github.com/hoppscotch/hoppscotch/wiki/Proxy)
+- [Environments](https://github.com/hoppscotch/hoppscotch/wiki/Environments)
 - [Pre-Request Scripts](https://github.com/hoppscotch/hoppscotch/wiki/Pre-Request-Scripts)
 - [Post Request Tests](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests)
 - [i18n](https://github.com/hoppscotch/hoppscotch/wiki/i18n)
