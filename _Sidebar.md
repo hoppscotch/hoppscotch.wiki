@@ -34,6 +34,6 @@
 - [Teams](https://github.com/hoppscotch/hoppscotch/wiki/Teams)
 
 **Others**
-- [Story behind Hoppscotch (Postwoman)](https://dev.to/liyasthomas/i-created-postwoman-an-online-open-source-api-request-builder-41md)
+- [Story behind Hoppscotch](https://dev.to/liyasthomas/i-created-postwoman-an-online-open-source-api-request-builder-41md)
 - [Twitter](https://twitter.com/liyasthomas)
 - [Privacy policy - proxy server](https://github.com/hoppscotch/proxyscotch/wiki/Privacy-policy)
