@@ -187,7 +187,7 @@ pw.test("a group of tests", () => {
 
 ```javascript
 pw.test("Response status is 200", () => {
-  pw.expect(response.status).toBe(200);
+  pw.expect(pw.response.status).toBe(200);
 });
 ```
 
