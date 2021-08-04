@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://hoppscotch.io"><img src="https://raw.githubusercontent.com/hoppscotch/hoppscotch/main/static/logo.png" alt="Hoppscotch" height="128"></a>
+  <a href="https://hoppscotch.io"><img src="https://raw.githubusercontent.com/hoppscotch/hoppscotch/main/static/logo.png" alt="Hoppscotch" height="64"></a>
   <br>
-  <h1><a href="https://hoppscotch.io">Hoppscotch</a></h1>
+  <h2><a href="https://hoppscotch.io">Hoppscotch</a></h2>
   <p>
     <b>
-      A free, fast & beautiful API request builder - <a href="https://postwoman.launchaco.com">Subscribe</a>
+      Open source API development ecosystem
     </b>
   </p>
 </div>
