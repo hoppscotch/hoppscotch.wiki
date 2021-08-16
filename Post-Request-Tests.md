@@ -41,6 +41,7 @@ If neither a `pw.expect` nor `pw.test` statement is present, no test reports wil
 ## `pw` API
 
 - [`.expect(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#expectvalue)
+- [`.response(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#response)
 - [`.not`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#not)
 - [`.toBe(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobeexpectation)
 - [`.toBeLevel2xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobelevelxxx)
@@ -89,6 +90,16 @@ pw.test("Response is ok", () => {
 - `headers`: -object- The response headers.
 - `body`: -object- the data in the response. In many requests, this is the JSON sent by the server.
 
+### `.not`
+
+Test for the inverse by adding `.not` before calling the matcher function.
+
+```javascript
+// These tests will pass
+pw.expect(true).not.toBe(false);
+pw.expect(200).not.toBeLevel3xx();
+```
+
 ### `.toBe(value)`
 
 Test for exact equality using `toBe`.
@@ -104,16 +115,6 @@ pw.expect(pw.response.body.category).toBe("Sneakers");
 pw.expect("hello").toBe("Hello");
 pw.expect(5).toBe("5");
 pw.expect([]).toBe([]);
-```
-
-### `.not`
-
-Test for the inverse by adding `.not` before calling the matcher function.
-
-```javascript
-// These tests will pass
-pw.expect(true).not.toBe(false);
-pw.expect(200).not.toBeLevel3xx();
 ```
 
 ### `.toBeLevelxxx()`
