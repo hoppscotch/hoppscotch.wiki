@@ -41,7 +41,7 @@ If neither a `pw.expect` nor `pw.test` statement is present, no test reports wil
 ## `pw` API
 
 - [`.expect(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#expectvalue)
-- [`.response(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#response)
+- [`.response`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#response)
 - [`.not`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#not)
 - [`.toBe(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobeexpectation)
 - [`.toBeLevel2xx(value)`](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests#tobelevelxxx)
