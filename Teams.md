@@ -6,7 +6,7 @@
 
 ### **[Join now →](https://forms.gle/XPYDMp8m6JHNWcYp9)**
 
-Use your email address linked with Hoppscotch. Find your linked email address under the [Account section](https://hoppscotch.io/settings) on the Settings page [[sample screenshot](https://i.imgur.com/jajFo2N.png)].
+Use your email address linked with Hoppscotch. Find your linked email address under the [Account section](https://hoppscotch.io/settings) on the Settings page.
 
 <sub>We'll grant access to 100 users per week.</sub>
 
@@ -20,7 +20,8 @@ Once you have an invite - the teams feature will be available in your [Dashboard
 2. Click "**+ New**" under the Teams section to create a new team
 3. Provide a team name and click "**Save**"
 
-![sample screenshot](https://i.imgur.com/er42jCr.png)
+![sample screenshot](https://i.imgur.com/L3d1gc2.png)
+![sample screenshot](https://i.imgur.com/YXLIbU8.png)
 
 ---
 
@@ -31,7 +32,7 @@ Once you have an invite - the teams feature will be available in your [Dashboard
 3. Add team member's email address (member should also sign up to **[Beta users waiting list](https://forms.gle/XPYDMp8m6JHNWcYp9)**)
 4. Choose user role and click "**Save**"
 
-![sample screenshot](https://i.imgur.com/mCA16mI.png)
+![sample screenshot](https://i.imgur.com/R0AeFrp.png)
 
 Once you create a Team - you'll have the `OWNER` role. Every team owner can add/edit/delete team members.
 
@@ -48,7 +49,9 @@ Owners can add multiple members at once - just click "**+ Add new**" under the M
 3. Click "**+ New**" under the "Teams collections" section to create a new shared collection
 4. Provide a collection name and click "**Save**"
 
-![sample screenshot](https://i.imgur.com/2mWVo3G.png)
+![sample screenshot](https://i.imgur.com/zBKHJ0e.png)
+![sample screenshot](https://i.imgur.com/OylVFOs.png)
+![sample screenshot](https://i.imgur.com/ioK7ksf.png)
 
 ---
 
@@ -60,4 +63,5 @@ Once you're a member of a Team with `OWNER` or `EDITOR` roles, you can add reque
 2. Click on the "Save to collection" icon button under the request section [[sample screenshot](https://i.imgur.com/JVTcJm2.png)]
 3. Choose your Team and Collection from the "Save request" window and click "**Save**"
 
-![sample screenshot](https://i.imgur.com/3KSZmPf.png)
+![sample screenshot](https://i.imgur.com/nQs3T14.png)
+![sample screenshot](https://i.imgur.com/cfVaM0R.png)
