@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://hoppscotch.io"><img src="https://raw.githubusercontent.com/hoppscotch/hoppscotch/main/static/logo.png" alt="Hoppscotch" height="64"></a>
+  <a href="https://hoppscotch.io"><img src="https://avatars.githubusercontent.com/u/56705483" alt="Hoppscotch" height="64"></a>
   <br>
   <h2><a href="https://hoppscotch.io">Hoppscotch</a></h2>
   <p>
