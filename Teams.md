@@ -2,17 +2,7 @@
 
 **Beta feature**
 
-## **Step 1: Join Beta user waiting list**
-
-### **[Join now →](https://forms.gle/XPYDMp8m6JHNWcYp9)**
-
-Use your email address linked with Hoppscotch. Find your linked email address under the [Account section](https://hoppscotch.io/settings) on the Settings page.
-
-<sub>We'll grant access to 100 users per week.</sub>
-
----
-
-## **Step 2: Create a Team**
+## **Step 1: Create a Team**
 
 Once you have an invite - the teams feature will be available in your [Dashboard](https://hoppscotch.io) (under Collections) and [Setting](https://hoppscotch.io/settings) page [[sample screenshot](https://i.imgur.com/C9zItGj.png)].
 
@@ -25,7 +15,7 @@ Once you have an invite - the teams feature will be available in your [Dashboard
 
 ---
 
-## **Step 3: Add Team member**
+## **Step 2: Add Team member**
 
 1. Click on a team to add/edit/delete team members
 2. Click "**+ Add new**" under the Members section to create a new team member
@@ -42,7 +32,7 @@ Owners can add multiple members at once - just click "**+ Add new**" under the M
 
 ---
 
-## **Step 4: Add Team Collection**
+## **Step 3: Add Team Collection**
 
 1. Proceed to [Dashboard](https://hoppscotch.io)
 2. Choose you Team from **Collection (right sidebar) > Collections > Team Collections**
@@ -55,7 +45,7 @@ Owners can add multiple members at once - just click "**+ Add new**" under the M
 
 ---
 
-## **Step 5: Share request to Team members**
+## **Step 4: Share request to Team members**
 
 Once you're a member of a Team with `OWNER` or `EDITOR` roles, you can add requests to shared Collections
 
