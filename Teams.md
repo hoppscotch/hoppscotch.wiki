@@ -4,9 +4,9 @@
 
 ## **Step 1: Create a Team**
 
-Once you have an invite - the teams feature will be available in your [Dashboard](https://hoppscotch.io) (under Collections) and [Setting](https://hoppscotch.io/settings) page [[sample screenshot](https://i.imgur.com/C9zItGj.png)].
+Teams feature will be available in your [Profile](https://hoppscotch.io/profile) (under Teams tab).
 
-1. Proceed to the [Settings page](https://hoppscotch.io/settings)
+1. Proceed to the [Profile page](https://hoppscotch.io/profile)
 2. Click "**+ New**" under the Teams section to create a new team
 3. Provide a team name and click "**Save**"
 
@@ -19,14 +19,14 @@ Once you have an invite - the teams feature will be available in your [Dashboard
 
 1. Click on a team to add/edit/delete team members
 2. Click "**+ Add new**" under the Members section to create a new team member
-3. Add team member's email address (member should also sign up to **[Beta users waiting list](https://forms.gle/XPYDMp8m6JHNWcYp9)**)
+3. Add team member's email address
 4. Choose user role and click "**Save**"
 
 ![sample screenshot](https://i.imgur.com/R0AeFrp.png)
 
 Once you create a Team - you'll have the `OWNER` role. Every team owner can add/edit/delete team members.
 
-Owners can add multiple members at once - just click "**+ Add new**" under the Members section and provide member's details before saving the team.
+Owners can add multiple members at once - just click "**+ Add new**" under the Members section and provide members' details before saving the team.
 
 <sub>An owner can only exit from a team if there exists another owner.</sub>
 
@@ -34,7 +34,7 @@ Owners can add multiple members at once - just click "**+ Add new**" under the M
 
 ## **Step 3: Add Team Collection**
 
-1. Proceed to [Dashboard](https://hoppscotch.io)
+1. Proceed to [Profile page](https://hoppscotch.io/profile)
 2. Choose you Team from **Collection (right sidebar) > Collections > Team Collections**
 3. Click "**+ New**" under the "Teams collections" section to create a new shared collection
 4. Provide a collection name and click "**Save**"
