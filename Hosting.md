@@ -7,14 +7,14 @@ Nuxt.js gives you the ability to host your web application on any static hosting
 To generate our web application into static files:
 
 ```
-npm run generate
+pnpm run generate
 ```
 
 It will create a dist folder with everything inside ready to be deployed on a static hosting site.
 To return a non-zero status code when a page error is encountered and let the CI/CD fail the deployment or build, you can use the --fail-on-error argument.
 
 ```
-npm run generate --fail-on-error
+pnpm run generate --fail-on-error
 
 // OR
 
@@ -26,7 +26,7 @@ yarn generate --fail-on-error
 
 The SPA idea is simple! When SPA mode is enabled and we run build, generation automatically starts after the build. This generation contains common meta and resource links, but not page content.
 
-1. Run `npm run build`.
+1. Run `pnpm run build`.
 2. Deploy the created `dist/` folder to your static hosting like Surge, GitHub Pages or nginx.
 
 [Read more on Nuxt commands](https://nuxtjs.org/guide/commands)
