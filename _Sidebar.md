@@ -1,41 +1,54 @@
 <div align="center">
-  <a href="https://hoppscotch.io"><img src="https://avatars.githubusercontent.com/u/56705483" alt="Hoppscotch" height="64"></a>
-  <br>
-  <h2><a href="https://hoppscotch.io">Hoppscotch</a></h2>
+  <a href="https://hoppscotch.io">
+    <img
+      src="https://avatars.githubusercontent.com/u/56705483"
+      alt="Hoppscotch Logo"
+      height="64"
+    />
+  </a>
+  <br />
+  <p>
+    <h3>
+      <b>
+        Hoppscotch
+      </b>
+    </h3>
+  </p>
   <p>
     <b>
       Open source API development ecosystem
     </b>
   </p>
+  <p>
+
+[![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen?logo=github)](CODE_OF_CONDUCT.md) [![Website](https://img.shields.io/website?url=https%3A%2F%2Fhoppscotch.io&logo=hoppscotch)](https://hoppscotch.io) [![Tests](https://github.com/hoppscotch/hoppscotch/actions/workflows/tests.yml/badge.svg)](https://github.com/hoppscotch/hoppscotch/actions) [![Tweet](https://img.shields.io/twitter/url?url=https%3A%2F%2Fhoppscotch.io%2F)](https://twitter.com/share?text=%F0%9F%91%BD%20Hoppscotch%20%E2%80%A2%20Open%20source%20API%20development%20ecosystem%20-%20Helps%20you%20create%20requests%20faster,%20saving%20precious%20time%20on%20development.&url=https://hoppscotch.io&hashtags=hoppscotch&via=hoppscotch_io)
+
+  </p>
+  <p>
+    <sub>
+      Built with ❤︎ by
+      <a href="https://github.com/hoppscotch/hoppscotch/graphs/contributors">
+        contributors
+      </a>
+    </sub>
+  </p>
+  <br />
 </div>
 
 ---
 
-**Quick links**
-- [Hoppscotch.io](https://hoppscotch.io)
-- [GitHub](https://github.com/hoppscotch/hoppscotch)
-- [Docker](https://hub.docker.com/r/liyasthomas/postwoman)
-- [Issues](https://github.com/hoppscotch/hoppscotch/issues)
-- [Pull requests](https://github.com/hoppscotch/hoppscotch/pulls)
+* [Hoppscotch](https://hoppscotch.io)
 
-**Features**
-- [PWA](https://github.com/hoppscotch/hoppscotch/wiki/PWA)
-- [Customize](https://github.com/hoppscotch/hoppscotch/wiki/Customize)
-- [WebSocket](https://github.com/hoppscotch/hoppscotch/wiki/WebSocket)
-- [History](https://github.com/hoppscotch/hoppscotch/wiki/History)
-- [Collections](https://github.com/hoppscotch/hoppscotch/wiki/Collections)
-- [Proxy](https://github.com/hoppscotch/hoppscotch/wiki/Proxy)
-- [Environments](https://github.com/hoppscotch/hoppscotch/wiki/Environments)
-- [Pre-Request Scripts](https://github.com/hoppscotch/hoppscotch/wiki/Pre-Request-Scripts)
-- [Post Request Tests](https://github.com/hoppscotch/hoppscotch/wiki/Post-Request-Tests)
-- [i18n](https://github.com/hoppscotch/hoppscotch/wiki/i18n)
-- [Hosting](https://github.com/hoppscotch/hoppscotch/wiki/Hosting)
-- [Shortcuts](https://github.com/hoppscotch/hoppscotch/wiki/Shortcuts)
-- [Teams](https://github.com/hoppscotch/hoppscotch/wiki/Teams)
+* [GitHub](https://github.com/hoppscotch/hoppscotch)
 
-**Others**
-- [Story behind Hoppscotch](https://dev.to/liyasthomas/i-created-postwoman-an-online-open-source-api-request-builder-41md)
-- [Twitter](https://twitter.com/liyasthomas)
-- [Privacy policy](https://github.com/hoppscotch/hoppscotch/wiki/Privacy-Policy)
-- [Privacy policy (Proxyscotch)](https://github.com/hoppscotch/proxyscotch/wiki/Privacy-policy)
-- [Terms & Conditions](https://github.com/hoppscotch/hoppscotch/wiki/Terms-&-Conditions)
+* [Documentation](https://docs.hoppscotch.io)
+
+* [Docker](https://hub.docker.com/r/hoppscotch/hoppscotch)
+
+* [Issues](https://github.com/hoppscotch/hoppscotch/issues)
+
+* [Pull requests](https://github.com/hoppscotch/hoppscotch/pulls)
+
+* [Privacy policy](https://docs.hoppscotch.io/support/privacy)
+
+* [Terms and conditions](https://docs.hoppscotch.io/support/terms)
