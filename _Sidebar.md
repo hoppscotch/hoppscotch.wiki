@@ -3,7 +3,7 @@
     <img
       src="https://avatars.githubusercontent.com/u/56705483"
       alt="Hoppscotch Logo"
-      height="64"
+      height="32"
     />
   </a>
   <br />
@@ -27,7 +27,6 @@
       </a>
     </sub>
   </p>
-  <br />
 </div>
 
 ---
